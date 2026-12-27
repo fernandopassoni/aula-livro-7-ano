@@ -19,7 +19,7 @@ Aula-mãe mobile-first e offline com **23 capítulos do LIVRO 7 ANO — Atividad
 - passaporte do livro, com opção de imprimir/salvar PDF;
 - guia do professor com plano de 8 encontros, curadoria de temas sensíveis, acessibilidade e gabarito comentado dos 69 desafios;
 - BNCC conferida no documento oficial do MEC (2018): competências gerais 2, 5, 7, 8 e 10; habilidades de Ciências e Educação Física;
-- 23 aulas em PDF no projeto local (`aulas/7ano/aulas_pdf/`), com capa, leitura, desafios, glossário, plano de cuidado, BNCC e gabarito — **arquivos-base para os futuros podcasts**.
+- 23 aulas em PDF, com capa, leitura, desafios, glossário, plano de cuidado, BNCC e gabarito — **arquivos-base para os futuros podcasts**. [Baixar o pacote de PDFs (23 aulas)](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip).
 
 **Ainda não há podcasts nesta versão.** Os áudios serão inseridos posteriormente, com player, transcrição e nota de curadoria. As 23 aulas em PDF foram produzidas para servir de roteiro-base a esses episódios.
 

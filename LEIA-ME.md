@@ -23,7 +23,7 @@ O material foi criado a partir de `LIVRO 7 ANO.pdf`. O conteúdo é autoral, ins
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** 4 sugestões por capítulo; o estudante escolhe até 2, de forma opcional e mutável, sem caráter de prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 69 desafios e fontes.
-- **Sem podcasts nesta versão:** as 23 aulas em PDF de `aulas/7ano/aulas_pdf/` foram produzidas para servir de roteiro-base aos episódios. Quando os áudios forem fornecidos, serão incorporados com player, transcrição e nota de curadoria.
+- **Sem podcasts nesta versão:** as 23 aulas em PDF de `aulas/7ano/aulas_pdf/` foram produzidas para servir de roteiro-base aos episódios. O pacote também está no [GitHub Releases do Livro 7 ANO](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip). Quando os áudios forem fornecidos, serão incorporados com player, transcrição e nota de curadoria.
 - **Capa do livro** e identidade visual desta coleção, com fontes locais. A capa foi renderizada do PDF fornecido e recortada.
 
 ## Curadoria
