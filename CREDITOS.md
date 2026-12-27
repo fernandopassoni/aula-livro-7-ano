@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 7 ANO — Aula integrada com todos os capítulos**.
-Versão 1.0.0, 27 de dezembro de 2026.
+Versão 1.1.0, 27 de dezembro de 2026.
 
 ### Livro-base
 
@@ -34,13 +34,22 @@ As 23 aulas individuais estão em `../aulas_pdf/`, nomeadas por estação e posi
 - Tailwind CSS 4.3.5 — MIT. O CSS foi compilado localmente; não há CDN.
 - Nenhuma imagem de banco, biblioteca de ícones de terceiros ou rastreador foi adicionada além dos arquivos citados.
 
+### Podcast do capítulo 1
+
+- **Arquivo:** `assets/audio/importancia-atividade-fisica.m4a`.
+- **Título exibido:** “Qual a importância da atividade física para a boa saúde?”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 28 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 1 - Aula 1.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 1 (capítulo “Qual a importância da atividade física para a boa saúde?”), na Estação 1 — Movimento e saúde, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-importancia-atividade-fisica.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
 ### Podcasts e transcrições
 
-Esta versão 1.0.0 ainda não contém podcasts. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios. Quando os arquivos de áudio forem fornecidos pelo responsável, cada episódio será integrado à sua missão com player de áudio, transcrição e nota de curadoria.
+Nesta versão 1.1.0 há um episódio de podcast, o do capítulo 1. Os demais 22 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
 
 ### O que não foi usado
 
-A aula do Livro 6 ANO serviu como modelo de arquitetura, experiência e processo editorial. Seus textos, missões, perguntas, glossários, imagens e podcasts não foram incorporados a esta aula. Também não há transcrições de áudio nesta versão.
+A aula do Livro 6 ANO serviu como modelo de arquitetura, experiência e processo editorial. Seus textos, missões, perguntas, glossários, imagens e podcasts não foram incorporados a esta aula. As transcrições de áudio presentes nesta versão são as do podcast próprio do Livro 7 ANO.
 
 ### Marcas
 

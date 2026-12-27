@@ -23,7 +23,7 @@ O material foi criado a partir de `LIVRO 7 ANO.pdf`. O conteúdo é autoral, ins
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** 4 sugestões por capítulo; o estudante escolhe até 2, de forma opcional e mutável, sem caráter de prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 69 desafios e fontes.
-- **Sem podcasts nesta versão:** as 23 aulas em PDF de `aulas/7ano/aulas_pdf/` foram produzidas para servir de roteiro-base aos episódios. O pacote também está no [GitHub Releases do Livro 7 ANO](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip). Quando os áudios forem fornecidos, serão incorporados com player, transcrição e nota de curadoria.
+- **Podcast do capítulo 1:** “Qual a importância da atividade física para a boa saúde?” (5 min 28 s), com player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. Os outros 22 áudios ainda não foram fornecidos. As 23 aulas em PDF de `aulas/7ano/aulas_pdf/` serviram de roteiro-base; o pacote também está no [GitHub Releases do Livro 7 ANO](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip).
 - **Capa do livro** e identidade visual desta coleção, com fontes locais. A capa foi renderizada do PDF fornecido e recortada.
 
 ## Curadoria
@@ -76,6 +76,6 @@ O progresso desta versão usa a chave `expedicao-bem-estar-livro7-v1`, separada 
 
 **Publicado em:** <https://fernandopassoni.github.io/aula-livro-7-ano/> — repositório <https://github.com/fernandopassoni/aula-livro-7-ano>.
 
-O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 0,47 MiB.
+O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 7,30 MiB, com a capa e o primeiro podcast embutidos.
 
-**Versão 1.0.0 — 27 de dezembro de 2026.** Primeira versão do Livro 7 ANO: 23 missões, 4 estações, 69 desafios e BNCC do 7º ano. Áudio dos podcasts pendente.
+**Versão 1.1.0 — 27 de dezembro de 2026.** Livro 7 ANO: 23 missões, 4 estações, 69 desafios, BNCC do 7º ano e o primeiro podcast (capítulo 1). Os demais áudios estão pendentes.

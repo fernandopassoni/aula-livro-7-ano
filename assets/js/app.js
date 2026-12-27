@@ -2456,6 +2456,7 @@
 
 
 
+    $('#importanciaAtividadePodcast').hidden = m.id !== 1;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
