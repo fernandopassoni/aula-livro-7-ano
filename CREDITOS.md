@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 7 ANO — Aula integrada com todos os capítulos**.
-Versão 1.1.3, 27 de dezembro de 2026.
+Versão 1.1.4, 27 de dezembro de 2026.
 
 ### Livro-base
 
@@ -70,9 +70,18 @@ As 23 aulas individuais estão em `../aulas_pdf/`, nomeadas por estação e posi
 - **Uso:** integrado à missão 4 (capítulo “Nunca é tarde ou cedo demais para praticar atividades físicas”), na Estação 1 — Movimento e saúde, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-nunca-e-tarde-ou-cedo-demais.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
+### Podcast do capítulo 5
+
+- **Arquivo:** `assets/audio/musculos.m4a`.
+- **Título exibido:** “Músculos”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 6 min 07 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 1.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 5 (capítulo “Músculos”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-musculos.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
 ### Podcasts e transcrições
 
-Nesta versão 1.1.3 há quatro episódios de podcast, os dos capítulos 1 a 4. Os demais 19 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
+Nesta versão 1.1.4 há cinco episódios de podcast, os dos capítulos 1 a 5. Os demais 18 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
 
 ### O que não foi usado
 

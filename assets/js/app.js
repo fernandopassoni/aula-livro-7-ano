@@ -2460,6 +2460,7 @@
     $('#beneficiosMentaisPodcast').hidden = m.id !== 2;
     $('#diferencaExercicioPodcast').hidden = m.id !== 3;
     $('#nuncaTardeCedoPodcast').hidden = m.id !== 4;
+    $('#musculosPodcast').hidden = m.id !== 5;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
