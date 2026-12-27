@@ -23,7 +23,7 @@ O material foi criado a partir de `LIVRO 7 ANO.pdf`. O conteúdo é autoral, ins
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** 4 sugestões por capítulo; o estudante escolhe até 2, de forma opcional e mutável, sem caráter de prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 69 desafios e fontes.
-- **Podcasts:** nesta versão há 5 episódios: os quatro capítulos da Estação 1 — “Qual a importância da atividade física para a boa saúde?” (capítulo 1, 5 min 28 s), “Os benefícios mentais da atividade física para os adolescentes” (capítulo 2, 5 min 45 s), “A diferença entre atividade física e exercício físico?” (capítulo 3, 5 min 22 s) e “Nunca é tarde ou cedo demais para praticar atividades físicas” (capítulo 4, 5 min 38 s) — e “Músculos” (capítulo 5, 6 min 07 s), da Estação 2. Todos têm player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. Os outros 18 áudios ainda não foram fornecidos. As 23 aulas em PDF de `aulas/7ano/aulas_pdf/` serviram de roteiro-base; o pacote também está no [GitHub Releases do Livro 7 ANO](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip).
+- **Podcasts:** nesta versão há 6 episódios: os quatro capítulos da Estação 1 — “Qual a importância da atividade física para a boa saúde?” (capítulo 1, 5 min 28 s), “Os benefícios mentais da atividade física para os adolescentes” (capítulo 2, 5 min 45 s), “A diferença entre atividade física e exercício físico?” (capítulo 3, 5 min 22 s) e “Nunca é tarde ou cedo demais para praticar atividades físicas” (capítulo 4, 5 min 38 s) — e os capítulos 5 e 6, “Músculos” (6 min 07 s) e “O sistema musculoesquelético” (5 min 57 s), da Estação 2. Todos têm player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. Os outros 17 áudios ainda não foram fornecidos. As 23 aulas em PDF de `aulas/7ano/aulas_pdf/` serviram de roteiro-base; o pacote também está no [GitHub Releases do Livro 7 ANO](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip).
 - **Capa do livro** e identidade visual desta coleção, com fontes locais. A capa foi renderizada do PDF fornecido e recortada.
 
 ## Curadoria
@@ -76,6 +76,6 @@ O progresso desta versão usa a chave `expedicao-bem-estar-livro7-v1`, separada 
 
 **Publicado em:** <https://fernandopassoni.github.io/aula-livro-7-ano/> — repositório <https://github.com/fernandopassoni/aula-livro-7-ano>.
 
-O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 35,85 MiB, com a capa e os cinco podcasts embutidos.
+O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 43,26 MiB, com a capa e os seis podcasts embutidos.
 
-**Versão 1.1.4 — 27 de dezembro de 2026.** Livro 7 ANO: 23 missões, 4 estações, 69 desafios, BNCC do 7º ano e cinco podcasts (capítulos 1 a 5). Os demais áudios estão pendentes.
+**Versão 1.1.5 — 27 de dezembro de 2026.** Livro 7 ANO: 23 missões, 4 estações, 69 desafios, BNCC do 7º ano e seis podcasts (capítulos 1 a 6). Os demais áudios estão pendentes.

@@ -1,6 +1,6 @@
 # Livro 7 ANO — Expedição Bem-Estar
 
-**Versão 1.1.4 — aula integrada de Atividade Física, com 23 missões em 4 estações e os podcasts dos capítulos 1 a 5 (Estação 1 completa e início da Estação 2).**
+**Versão 1.1.5 — aula integrada de Atividade Física, com 23 missões em 4 estações e os podcasts dos capítulos 1 a 6 (Estação 1 completa e dois capítulos da Estação 2).**
 
 ## Publicado
 
@@ -21,7 +21,7 @@ Aula-mãe mobile-first e offline com **23 capítulos do LIVRO 7 ANO — Atividad
 - BNCC conferida no documento oficial do MEC (2018): competências gerais 2, 5, 7, 8 e 10; habilidades de Ciências e Educação Física;
 - 23 aulas em PDF, com capa, leitura, desafios, glossário, plano de cuidado, BNCC e gabarito — **arquivos-base dos podcasts**. [Baixar o pacote de PDFs (23 aulas)](https://github.com/fernandopassoni/aula-livro-7-ano/releases/latest/download/Aulas_Livro_7_ANO_pdfs.zip).
 
-**Nesta versão há 5 de 23 podcasts:** todos os quatro capítulos da Estação 1 e o capítulo 5, “Músculos” (Estação 2, 6 min 07 s), todos com player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. Os outros 18 áudios serão inseridos quando fornecidos. As 23 aulas em PDF serviram de roteiro-base a esses episódios.
+**Nesta versão há 6 de 23 podcasts:** os quatro capítulos da Estação 1 e os capítulos 5 e 6, “Músculos” (6 min 07 s) e “O sistema musculoesquelético” (5 min 57 s), todos com player de áudio, capa quadrada, transcrição em 9 parágrafos e nota de curadoria. Os outros 17 áudios serão inseridos quando fornecidos. As 23 aulas em PDF serviram de roteiro-base a esses episódios.
 
 A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.
 

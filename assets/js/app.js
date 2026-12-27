@@ -2461,6 +2461,7 @@
     $('#diferencaExercicioPodcast').hidden = m.id !== 3;
     $('#nuncaTardeCedoPodcast').hidden = m.id !== 4;
     $('#musculosPodcast').hidden = m.id !== 5;
+    $('#sistemaMusculoesqueleticoPodcast').hidden = m.id !== 6;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
