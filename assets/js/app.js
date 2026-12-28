@@ -2478,6 +2478,7 @@
     $('#primeirosSocorrosPodcast').hidden = m.id !== 20;
     $('#hipertensaoPodcast').hidden = m.id !== 21;
     $('#diabetesPodcast').hidden = m.id !== 22;
+    $('#alcoolSubstanciasPodcast').hidden = m.id !== 23;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
