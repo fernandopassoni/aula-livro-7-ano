@@ -2473,6 +2473,7 @@
     $('#obesidadeAdolescenciaPodcast').hidden = m.id !== 15;
     $('#lesoesEsportivasPodcast').hidden = m.id !== 16;
     $('#suplementosAlimentaresPodcast').hidden = m.id !== 17;
+    $('#posturaPodcast').hidden = m.id !== 18;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
