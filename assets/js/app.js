@@ -2463,6 +2463,7 @@
     $('#musculosPodcast').hidden = m.id !== 5;
     $('#sistemaMusculoesqueleticoPodcast').hidden = m.id !== 6;
     $('#metabolismoPodcast').hidden = m.id !== 7;
+    $('#cardiovascularPodcast').hidden = m.id !== 8;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
