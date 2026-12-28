@@ -76,6 +76,6 @@ O progresso desta versão usa a chave `expedicao-bem-estar-livro7-v1`, separada 
 
 **Publicado em:** <https://fernandopassoni.github.io/aula-livro-7-ano/> — repositório <https://github.com/fernandopassoni/aula-livro-7-ano>.
 
-O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 163,71 MiB, com a capa e os 16 podcasts embutidos.
+O site é um produto independente, em `aula-livro-7-ano`, e não altera o Livro 6 ANO. A página usa GitHub Pages a partir da branch `main`, na raiz. O arquivo único tem 163,71 MiB, com a capa e os 23 podcasts embutidos.
 
 **Versão 1.3.0 — 28 de dezembro de 2026.** Livro 7 ANO: 23 missões, 4 estações, 69 desafios, BNCC do 7º ano e os 23 podcasts (capítulos 1 a 23). Série completa.
