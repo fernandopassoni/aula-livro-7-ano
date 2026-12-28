@@ -2471,6 +2471,7 @@
     $('#forcaMuscularPodcast').hidden = m.id !== 13;
     $('#hormoniosPodcast').hidden = m.id !== 14;
     $('#obesidadeAdolescenciaPodcast').hidden = m.id !== 15;
+    $('#lesoesEsportivasPodcast').hidden = m.id !== 16;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
