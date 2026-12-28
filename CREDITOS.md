@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 7 ANO — Aula integrada com todos os capítulos**.
-Versão 1.1.8, 28 de dezembro de 2026.
+Versão 1.1.9, 28 de dezembro de 2026.
 
 ### Livro-base
 
@@ -160,9 +160,18 @@ As 23 aulas individuais estão em `../aulas_pdf/`, nomeadas por estação e posi
 - **Uso:** integrado à missão 14 (capítulo “O estímulo dos hormônios pela atividade física”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-hormonios-atividade-fisica.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
+### Podcast do capítulo 15
+
+- **Arquivo:** `assets/audio/causas-da-obesidade-na-adolescencia.m4a`.
+- **Título exibido:** “Causas da obesidade na adolescência”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 28 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 3 - Aula 1.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 15 (capítulo “Causas da obesidade na adolescência”), na Estação 3 — Cuidado, corpo e rotina, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-causas-da-obesidade-na-adolescencia.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
 ### Podcasts e transcrições
 
-Nesta versão 1.1.8 há 14 episódios de podcast, os dos capítulos 1 a 14. Os demais 9 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
+Nesta versão 1.1.9 há 15 episódios de podcast, os dos capítulos 1 a 15. Os demais 8 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
 
 ### O que não foi usado
 
