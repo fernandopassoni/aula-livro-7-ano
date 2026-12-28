@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 7 ANO — Aula integrada com todos os capítulos**.
-Versão 1.1.7, 28 de dezembro de 2026.
+Versão 1.1.8, 28 de dezembro de 2026.
 
 ### Livro-base
 
@@ -106,9 +106,63 @@ As 23 aulas individuais estão em `../aulas_pdf/`, nomeadas por estação e posi
 - **Uso:** integrado à missão 8 (capítulo “Sistema cardiovascular”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-sistema-cardiovascular.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
+### Podcast do capítulo 9
+
+- **Arquivo:** `assets/audio/sistema-cardiorrespiratorio-e-cardiovascular.m4a`.
+- **Título exibido:** “Sistema cardiorrespiratório e sistema cardiovascular”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 46 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 5.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 9 (capítulo “Sistema cardiorrespiratório e sistema cardiovascular”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-sistema-cardiorrespiratorio-e-cardiovascular.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 10
+
+- **Arquivo:** `assets/audio/frequencia-cardiaca.m4a`.
+- **Título exibido:** “A importância da frequência cardíaca”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 21 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 6.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 10 (capítulo “A importância da frequência cardíaca”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-frequencia-cardiaca.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 11
+
+- **Arquivo:** `assets/audio/exercicios-aerobicos.m4a`.
+- **Título exibido:** “Exercícios cardiovasculares ou aeróbicos”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 45 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 7.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 11 (capítulo “Exercícios cardiovasculares ou aeróbicos”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-exercicios-aerobicos.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 12
+
+- **Arquivo:** `assets/audio/flexibilidade.m4a`.
+- **Título exibido:** “Flexibilidade”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 44 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 8.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 12 (capítulo “Flexibilidade”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-flexibilidade.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 13
+
+- **Arquivo:** `assets/audio/forca-muscular.m4a`.
+- **Título exibido:** “Atividade de força muscular”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 36 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 9.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 13 (capítulo “Atividade de força muscular”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-forca-muscular.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 14
+
+- **Arquivo:** `assets/audio/hormonios-atividade-fisica.m4a`.
+- **Título exibido:** “O estímulo dos hormônios pela atividade física”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 6 min 08 s; em português.
+- **Origem:** arquivo `Livro 7 - Estação 2 - Aula 10.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 14 (capítulo “O estímulo dos hormônios pela atividade física”), na Estação 2 — Sistemas em movimento, com player de áudio nativo, capa, transcrição em 9 parágrafos e nota de curadoria. A capa `assets/img/podcast/capa-hormonios-atividade-fisica.webp` é uma composição própria da aula, inspirada na identidade visual dos podcasts do Livro 6 ANO.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
 ### Podcasts e transcrições
 
-Nesta versão 1.1.7 há oito episódios de podcast, os dos capítulos 1 a 8. Os demais 15 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
+Nesta versão 1.1.8 há 14 episódios de podcast, os dos capítulos 1 a 14. Os demais 9 áudios ainda não foram fornecidos. As 23 aulas em PDF foram produzidas para servir de roteiro-base aos episódios e continuam disponíveis no projeto.
 
 ### O que não foi usado
 

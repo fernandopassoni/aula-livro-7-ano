@@ -2464,6 +2464,12 @@
     $('#sistemaMusculoesqueleticoPodcast').hidden = m.id !== 6;
     $('#metabolismoPodcast').hidden = m.id !== 7;
     $('#cardiovascularPodcast').hidden = m.id !== 8;
+    $('#cardiorrespiratorioPodcast').hidden = m.id !== 9;
+    $('#frequenciaCardiacaPodcast').hidden = m.id !== 10;
+    $('#aerobicosPodcast').hidden = m.id !== 11;
+    $('#flexibilidadePodcast').hidden = m.id !== 12;
+    $('#forcaMuscularPodcast').hidden = m.id !== 13;
+    $('#hormoniosPodcast').hidden = m.id !== 14;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
