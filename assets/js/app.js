@@ -2413,6 +2413,7 @@
     currentMission = m.id;
     const st = stationOf(m.station);
     $('#mapView').hidden = true; $('#passportView').hidden = true; $('#missionView').hidden = false;
+    $('#progressChip').hidden = false;
     $('#missionStation').textContent = st.kicker + ' · ' + st.title;
     $('#missionProgress').textContent = `Capítulo ${m.id} de ${TOTAL}`;
     $('#missionTitle').textContent = m.title;
@@ -2490,6 +2491,7 @@
   function showMap(opts) {
     currentMission = null; pausePodcast();
     $('#missionView').hidden = true; $('#passportView').hidden = true; $('#mapView').hidden = false;
+    $('#progressChip').hidden = true;
     renderMap();
     document.title = 'Livro 7 ANO — Expedição Bem-Estar';
     scrollTop();
@@ -2499,6 +2501,7 @@
   function showPassport() {
     currentMission = null; pausePodcast();
     $('#mapView').hidden = true; $('#missionView').hidden = true; $('#passportView').hidden = false;
+    $('#progressChip').hidden = false;
     const done = doneCount();
     $('#passportCount').textContent = done === 0 ? 'Você ainda não concluiu nenhum capítulo. Escolha uma missão no mapa para começar.' : `Você visitou e concluiu ${done} de ${TOTAL} capítulos.`;
     $('#passportFill').style.width = `${Math.round(done / TOTAL * 100)}%`;
